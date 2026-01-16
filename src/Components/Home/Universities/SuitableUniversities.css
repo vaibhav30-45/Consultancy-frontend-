@@ -1,0 +1,128 @@
+.suitable-page {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+/* HEADER */
+.suitable-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.suitable-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f3d2e;
+}
+
+.suitable-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+/* INFO BAR */
+.info-bar {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  background: #fbf3e6;
+  padding: 14px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* GRID */
+.university-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CARD */
+.university-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.university-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.university-card h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f3d2e;
+}
+
+.location {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.university-card hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+.popular {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* TAGS */
+.tags {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tags span {
+  background: #efe7da;
+  color: #374151;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* BUTTON */
+.view-btn {
+  margin-top: 10px;
+  padding: 10px 24px;
+  background: #e9663c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #d85a32;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .university-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .university-grid {
+    grid-template-columns: 1fr;
+  }
+}

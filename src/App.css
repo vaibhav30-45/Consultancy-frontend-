@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+}
+
+.section {
+  padding: 60px;
+  text-align: center;
+}
+
+.light {
+  background: #fff;
+}
+
+.btn-fill {
+  background: #f37021;
+  border: none;
+  padding: 10px 16px;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  border: 1px solid #0b4f44;
+  padding: 8px 14px;
+  background: none;
+  cursor: pointer;
+}

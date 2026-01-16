@@ -1,0 +1,88 @@
+.about-section {
+  padding: 80px 10%;
+  background-color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #043730;
+}
+
+.about-header p {
+  color: #555555;
+  margin-top: 8px;
+}
+
+/* Content */
+.about-content {
+  display: flex;
+  align-items:center ;
+  gap: 60px;
+}
+
+/* Left Text */
+.about-text {
+  flex: 1;
+}
+
+.about-text h3 {
+  font-size: 22px;
+  
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.about-text p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444444;
+  margin-bottom: 25px;
+}
+
+.learn-btn {
+  background-color: #f0642c;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.learn-btn:hover {
+  background-color: #e5531f;
+}
+
+/* Image */
+.about-image {
+  flex: 1;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 8px;
+  z-index: 1;
+  position: relative;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-content {
+    flex-direction: column;
+  }
+
+  .about-section {
+    padding: 50px 6%;
+  }
+}

@@ -1,0 +1,171 @@
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: #f8fafc;
+}
+
+/* LEFT PANEL */
+.login-left {
+  flex: 1;
+  background: #063c35;
+  position: relative;
+  overflow: hidden;
+  padding: 90px 100px 0;
+}
+
+/* TEXT */
+.left-content {
+  max-width: 480px;
+  color: #fff;
+  z-index: 2;
+  position: relative;
+}
+
+.left-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.left-content p {
+  font-size: 17px;
+  line-height: 1.6;
+  opacity: 0.9;
+  text-align: center;
+}
+
+/* IMAGE — SAME AS SIGNUP */
+.student-img {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-40%);
+  width: 400px;
+  max-width: 85%;
+  z-index: 2;
+}
+
+/* BACKGROUND SHAPE */
+.login-left::after {
+  content: "";
+  position: absolute;
+  bottom: -120px;
+  left: 55%;
+  width: 320px;
+  height: 460px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* RIGHT PANEL */
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+/* BRAND */
+.brand img {
+  width: 200px;
+  margin-bottom: 30px;
+}
+
+/* FORM */
+.login-box h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+.login-box label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 8px 0 20px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+}
+
+/* PASSWORD */
+.password-box {
+  position: relative;
+}
+
+.password-box .eye {
+  position: absolute;
+  right: 16px;
+  top: 42%;
+  transform: translateY(-50%);
+}
+
+/* OPTIONS */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  background: #063c35;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* SIGNUP LINK */
+.signup {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-left {
+    padding: 60px 30px;
+    text-align: center;
+  }
+
+  .student-img {
+    position: static;
+    transform: none;
+    margin-top: 40px;
+    width: 260px;
+  }
+
+  .login-box {
+    padding: 30px;
+  }
+}

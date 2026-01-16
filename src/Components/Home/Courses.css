@@ -1,0 +1,147 @@
+.courses {
+  padding: 70px 80px;
+  background: #ffffff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  color: #0b4f44;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+/* Grid */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+/* Card */
+.course-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Image */
+.course-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+/* Body */
+.course-body {
+  padding: 22px;
+}
+
+/* Tags */
+.course-tags {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+.beginner {
+  background: #e6e1d7;
+  color: #0b4f44;
+}
+
+.free {
+  border: 1px solid #f37021;
+  color: #f37021;
+  background: transparent;
+}
+
+/* Title */
+.course-body h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0b4f44;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+/* Divider */
+.course-body hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 16px;
+}
+
+/* Stats */
+.course-stats {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Button */
+.courses-btn {
+  display: flex;
+  justify-content: flex-end;
+  text-decoration: none;
+}
+.courses-btn a {
+  text-decoration: none !important;
+}
+.courses-btn button:hover {
+  background: #ea580c;
+  color: #0b4f44;
+}
+
+/* hover par bhi na aaye */
+.courses-btn a:hover {
+  text-decoration: none;
+  color : #0b4f44;
+}
+
+.view-more {
+  background: #f37021;
+  color: #fff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.view-more span {
+  background: #fff;
+  color: #f37021;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .courses {
+    padding: 40px 20px;
+  }
+
+  .courses-btn {
+    justify-content: center;
+  }
+}

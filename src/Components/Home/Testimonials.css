@@ -1,0 +1,89 @@
+.nails-testi-section {
+  padding: 80px 20px;
+  background: #fdfdfd;
+  text-align: center;
+  overflow: hidden;
+}
+
+.nails-orange-text { color: #ff6600; font-size: 2.5rem; margin-bottom: 10px; }
+
+.nails-carousel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 450px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Wrapper Base */
+.nails-testi-card-wrapper {
+  position: absolute;
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 350px;
+  opacity: 0.6;
+}
+
+.nails-testi-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  text-align: left;
+  border: 1px solid #eee;
+}
+
+/* Position Logic */
+.nails-left-card {
+  transform: translateX(-110%) scale(0.85);
+  z-index: 1;
+}
+
+.nails-center-card {
+  transform: translateX(0) scale(1.1); 
+  z-index: 3;
+  opacity: 1;
+  border: 2px solid #ff6600;
+}
+
+.nails-right-card {
+  transform: translateX(110%) scale(0.85);
+  z-index: 1;
+}
+
+/* Content inside card */
+.nails-card-header { display: flex; justify-content: space-between; margin-bottom: 15px; }
+.nails-google-text { font-weight: bold; color: #4285F4; }
+.nails-quote-icon { color: #ff6600; margin-bottom: 10px; opacity: 0.3; }
+.nails-review-text { font-style: italic; color: #555; height: 80px; overflow: hidden; }
+
+.nails-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.nails-avatar {
+  width: 40px; height: 40px; background: #ff6600; color: white;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;
+}
+
+.nails-user-profile h4 { margin: 0; font-size: 1rem; }
+.nails-user-profile span { font-size: 0.8rem; color: #888; }
+
+/* Dots */
+.nails-dots-container { margin-top: 40px; }
+.nails-dot {
+  height: 10px; width: 10px; background: #ddd; border-radius: 50%;
+  display: inline-block; margin: 0 5px; cursor: pointer; transition: 0.3s;
+}
+.nails-dot.nails-active { background: #ff6600; width: 30px; border-radius: 10px; }
+
+@media (max-width: 900px) {
+  .nails-left-card, .nails-right-card { display: none; } 
+  .nails-center-card { transform: scale(1); }
+}

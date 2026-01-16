@@ -1,0 +1,108 @@
+.student-form-section {
+  padding: 80px 10%;
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+}
+
+.student-form-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.student-form-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #043730;
+}
+
+.student-form-header p {
+  color: #555555;
+  margin-top: 8px;
+}
+
+/* Form Box */
+.student-form {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}
+
+/* Grid */
+.student-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.student-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-form-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.student-form-group input,
+.student-form-group textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #9ca3af;
+  font-size: 14px;
+  outline: none;
+}
+
+.student-form-group input:focus,
+.student-form-group textarea:focus {
+  border-color: #f0642c;
+}
+
+
+.student-form-textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+
+.student-full-width {
+  grid-column: span 2;
+  margin-top: 20px;
+}
+
+/* Button */
+.student-submit-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 14px;
+  background-color: #f0642c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.student-submit-btn:hover {
+  background-color: #e5531f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-full-width {
+    grid-column: span 1;
+  }
+
+  .student-form {
+    padding: 25px;
+  }
+}
